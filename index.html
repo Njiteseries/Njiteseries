@@ -6,49 +6,89 @@
 <title>Njite Séries</title>
 <style>
 body{margin:0;font-family:Arial,sans-serif;background:#0b0b12;color:#fff}
-.capa-site{width:100%;display:block}
-.hero{padding:25px 20px;text-align:center}
-.hero p{color:#ddd;font-size:17px;line-height:1.5}
-.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
-h2{padding:10px 20px 0}
-.sub{padding:0 20px;color:#bbb}
-.serie{padding:10px 20px;text-align:center}
-.serie img{width:100%;max-width:400px;border-radius:16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 20px 25px}
+.topo{position:sticky;top:0;background:#10101c;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+.logo{font-size:20px;font-weight:bold;color:#f5c518}
+.logo span{color:#fff}
+.topo a{color:#fff;text-decoration:none;font-size:20px}
+.menu{display:flex;gap:22px;padding:12px 16px;background:#10101c}
+.menu a{color:#ddd;text-decoration:none;font-weight:bold}
+.capa{position:relative}
+.capa img{width:100%;display:block}
+.capa .info{position:absolute;bottom:0;left:0;right:0;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.92));text-align:center}
+.capa h1{margin:6px 0;font-size:34px}
+.selos{color:#f5c518;font-size:14px}
+.btn{display:inline-block;background:#f5c518;color:#000;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px}
+.btnw{display:inline-block;background:#25d366;color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px}
+h2{padding:14px 16px 0}
+.fila{display:flex;gap:12px;padding:10px 16px;overflow-x:auto}
+.fila .item{min-width:120px;text-align:center}
+.fila img{width:120px;height:170px;object-fit:cover;border-radius:12px}
+.breve{width:120px;height:170px;background:#1a1a2b;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#888}
+.fila p{margin:6px 0;font-size:14px}
+#serie{display:none;padding:0 16px}
+.ep{display:flex;justify-content:space-between;align-items:center;background:#1a1a2b;border-radius:12px;padding:16px;margin:10px 0}
+.gratis{color:#25d366;font-weight:bold}
+.bloq{color:#f5c518;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 0 20px}
 .card{background:#1a1a2b;border-radius:14px;padding:18px;text-align:center}
-.card .price{font-size:28px;color:#f5c518;font-weight:bold;margin:8px 0}
+.card .price{font-size:26px;color:#f5c518;font-weight:bold;margin:8px 0}
 .card p{color:#bbb;font-size:14px}
 .best{border:2px solid #f5c518}
 .badge{background:#f5c518;color:#000;font-size:11px;font-weight:bold;padding:4px 10px;border-radius:20px}
 .card a{color:#25d366;font-weight:bold;text-decoration:none}
-.pay{margin:0 20px 25px;background:#16251a;border:1px solid #25d366;border-radius:14px;padding:20px;text-align:center}
-.pay .num{font-size:26px;font-weight:bold;margin:6px 0 2px}
+.pay{background:#16251a;border:1px solid #25d366;border-radius:14px;padding:20px;text-align:center;margin-bottom:20px}
+.pay .num{font-size:25px;font-weight:bold;margin:6px 0 2px}
 .pay .name{color:#f5c518;margin:0 0 16px}
 .pay p{color:#bbb;margin:0}
-.steps{padding:0 20px 25px;color:#ddd;line-height:1.7}
-footer{text-align:center;padding:25px;color:#888;font-size:14px;background:#10101c}
+.fora{background:#141a2e;border:1px solid #f5c518;border-radius:14px;padding:20px;text-align:center;margin-bottom:20px;line-height:1.9}
+.fora b{color:#f5c518}
+.fora p{color:#bbb;margin:0}
+.regras{background:#2e1414;border:1px solid #e05252;border-radius:14px;padding:20px;margin-bottom:25px;line-height:1.8;color:#eee;font-size:15px}
+.regras h3{margin:0 0 8px}
+#contactos{padding:0 16px 25px;color:#ddd;line-height:1.8}
+#contactos a{color:#f5c518;text-decoration:none}
+footer{background:#10101c;padding:25px 16px;color:#bbb;font-size:14px;line-height:1.9}
+footer b{color:#fff}
+footer .logo{font-size:24px;text-align:center;margin:16px 0}
+.centro{text-align:center}
 </style>
 </head>
 <body>
-<img class="capa-site" src="IMG-20261225-WA7039.jpg" alt="Njite Séries">
-<section class="hero">
-<p>Plataforma moçambicana de séries curtas 🇲🇿<br>Histórias nossas, feitas para ti.</p>
-<a class="btn" href="https://wa.me/258876447578?text=Ola!%20Quero%20assistir%20as%20series%20da%20Njite">💬 Falar no WhatsApp</a>
-</section>
-<h2>🎬 Catálogo</h2>
-<div class="serie">
-<a href="#precos"><img src="IMG-20261225-WA6365.jpg" alt="Mãe Solteira"></a>
-<p style="color:#bbb">Toca na capa para ver os preços 👆</p>
+<div class="topo">
+<div class="logo">NJITE <span>SÉRIES</span></div>
+<div><a href="#catalogo">🔍</a>&nbsp;&nbsp;<a href="https://wa.me/258876447578?text=Ola!%20Quero%20criar%20conta%20na%20Njite%20Series">👤</a></div>
 </div>
-<h2 id="precos">Preços - Mãe Solteira</h2>
-<p class="sub">200 episódios, 4 temporadas. Escolhe o pacote, paga num dos números abaixo e manda o comprovativo no WhatsApp.</p>
+<div class="menu"><a href="#">Início</a><a href="#catalogo">Catálogo</a><a href="#contactos">Contactos</a></div>
+<section class="capa">
+<img src="IMG-20261225-WA6365.jpg" alt="Mãe Solteira">
+<div class="info">
+<div class="selos">200 episódios • 4 temporadas</div>
+<h1>MÃE SOLTEIRA</h1>
+<a class="btn" href="#serie" onclick="abrir()">▶ Episódios 1 a 3 Grátis</a>
+</div>
+</section>
+<h2 id="catalogo">🎬 Catálogo</h2>
+<div class="fila">
+<div class="item"><a href="#serie" onclick="abrir()"><img src="IMG-20261225-WA6365.jpg" alt="Mãe Solteira"></a><p>Mãe Solteira<br><span style="color:#25d366">1 a 3 grátis</span></p></div>
+<div class="item"><div class="breve">Em Breve</div><p>&nbsp;</p></div>
+<div class="item"><div class="breve">Em Breve</div><p>&nbsp;</p></div>
+<div class="item"><div class="breve">Em Breve</div><p>&nbsp;</p></div>
+</div>
+<section id="serie">
+<h2 style="padding-left:0">Mãe Solteira</h2>
+<p style="color:#bbb">A história da Ancha, mãe que luta sozinha para criar a filha. Assiste os 3 primeiros episódios grátis.</p>
+<div class="ep"><b>Episódio 1</b><span class="gratis">▶ Grátis</span></div>
+<div class="ep"><b>Episódio 2</b><span class="gratis">▶ Grátis</span></div>
+<div class="ep"><b>Episódio 3</b><span class="gratis">▶ Grátis</span></div>
+<div class="ep"><b>Episódio 4 em diante</b><span class="bloq">🔒 Desbloquear</span></div>
+<h2 style="padding-left:0">Preços desta série</h2>
 <div class="grid">
-<div class="card"><b>1 Episódio</b><div class="price">10 MT</div><p>Para experimentar</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%201%20episodio%20de%20Mae%20Solteira%20-%2010MT">Comprar →</a></div>
+<div class="card"><b>1 Episódio</b><div class="price">10 MT</div><p>A partir do episódio 4</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%201%20episodio%20de%20Mae%20Solteira%20-%2010MT">Comprar →</a></div>
 <div class="card"><b>1ª Temporada</b><div class="price">350 MT</div><p>50 episódios</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20a%201a%20temporada%20de%20Mae%20Solteira%20-%20350MT">Comprar →</a></div>
-<div class="card"><b>Outras Temporadas</b><div class="price">400 MT</div><p>Cada temporada, 50 episódios</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20uma%20temporada%20de%20Mae%20Solteira%20-%20400MT">Comprar →</a></div>
+<div class="card"><b>Outras Temporadas</b><div class="price">400 MT</div><p>Cada uma, 50 episódios</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20uma%20temporada%20de%20Mae%20Solteira%20-%20400MT">Comprar →</a></div>
 <div class="card best"><span class="badge">MAIS VANTAJOSO</span><br><br><b>Série Completa</b><div class="price">1.099 MT</div><p>200 episódios. Poupa 901 MT!</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20a%20serie%20completa%20Mae%20Solteira%20-%201099MT">Comprar →</a></div>
 </div>
-<h2>💳 Como pagar</h2>
+<h2 style="padding-left:0">💳 Como pagar</h2>
 <div class="pay">
 <p>e-Mola e WhatsApp</p>
 <div class="num">876 447 578</div>
@@ -56,15 +96,48 @@ footer{text-align:center;padding:25px;color:#888;font-size:14px;background:#1010
 <p>M-Pesa</p>
 <div class="num">840 442 893</div>
 <p class="name">Sauda Saide</p>
-<p>Confirma o nome antes de meter o PIN.<br>Depois de pagar, manda o comprovativo no WhatsApp.</p>
+<p>Confirma o nome antes de meter o PIN.<br>Depois de pagar, manda o comprovativo no WhatsApp e desbloqueamos o teu acesso.</p>
 </div>
-<h2>Como funciona</h2>
-<div class="steps">
-1️⃣ Escolhe o pacote<br>
-2️⃣ Pagas com e-Mola ou M-Pesa<br>
-3️⃣ Mandas o comprovativo no WhatsApp 876 447 578<br>
-4️⃣ Desbloqueamos e começas a assistir 🍿
+<div class="fora">
+<h3 style="margin:0 0 8px">🌍 Fora de Moçambique?</h3>
+1ª Temporada: <b>7 USD</b><br>
+Outras Temporadas: <b>8 USD</b> cada<br>
+Série Completa: <b>19 USD</b>
+<p>Paga por WorldRemit ou Mukuru para o M-Pesa +258 840 442 893, Sauda Saide. Envia o valor exacto em USD, as taxas de envio são por conta de quem envia. Depois manda o comprovativo no WhatsApp.</p>
+<a class="btnw" href="https://wa.me/258876447578?text=Ola!%20Estou%20fora%20de%20Mocambique%20e%20quero%20pagar%20a%20serie%20Mae%20Solteira">💬 Pagar do exterior</a>
 </div>
-<footer>Njite Séries © 2026<br>Plataforma moçambicana de séries curtas 🇲🇿<br>WhatsApp: 876 447 578</footer>
+<div class="regras">
+<h3>⚠️ Regras de pagamento</h3>
+O acesso só é desbloqueado depois do pagamento <b>completo</b> do valor escolhido.<br>
+<b>Por episódio (10 MT):</b> se pagares incompleto, tens <b>24 horas</b> para completar a diferença.<br>
+<b>Por temporada ou série completa:</b> tens <b>7 dias</b> para completar a diferença.<br>
+Passado o prazo sem completar, o valor <b>não é devolvido</b> e não dá direito a acesso.<br>
+<b>Fora de Moçambique:</b> envia o valor exacto em USD como está no site. As taxas de envio são por conta de quem envia, não podem ser descontadas do valor da série.<br>
+Confirma o nome <b>Sauda Saide</b> e o número antes de confirmar. Transferência para número errado é responsabilidade de quem envia.<br>
+Guarda o comprovativo e manda no WhatsApp.
+</div>
+</section>
+<h2 id="contactos" style="padding-bottom:0">📩 Contactos</h2>
+<div id="contactos">
+WhatsApp: <a href="https://wa.me/258876447578">876 447 578</a><br>
+E-mail: <a href="mailto:njiteseriesmoz@gmail.com">njiteseriesmoz@gmail.com</a><br>
+Parcerias e publicidade: fala connosco por e-mail ou WhatsApp.<br>
+Junte-se a nós: actores e actrizes, manda a tua apresentação.
+<div class="centro"><a class="btnw" href="https://wa.me/258876447578?text=Ola!%20Quero%20assistir%20as%20series%20da%20Njite">💬 Falar no WhatsApp</a></div>
+</div>
+<footer>
+<b>Sobre</b><br>
+Termos de Uso<br>
+Política de Privacidade<br>
+Política de Cookies<br><br>
+<b>Contate-nos</b><br>
+WhatsApp: 876 447 578<br>
+E-mail: njiteseriesmoz@gmail.com
+<div class="logo">NJITE <span style="color:#fff">SÉRIES</span></div>
+<div class="centro"><b>Comunidade</b><br>Facebook &nbsp;|&nbsp; YouTube &nbsp;|&nbsp; TikTok<br><br>Njite Séries © 2026 🇲🇿</div>
+</footer>
+<script>
+function abrir(){document.getElementById('serie').style.display='block';}
+</script>
 </body>
 </html>
