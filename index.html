@@ -6,35 +6,65 @@
 <title>Njite Séries</title>
 <style>
 body{margin:0;font-family:Arial,sans-serif;background:#0b0b12;color:#fff}
-header{padding:18px;text-align:center;background:#141422}
-.logo{font-size:30px;font-weight:bold;color:#f5c518}
-.logo span{color:#fff}
-.hero{padding:50px 20px;text-align:center;background:linear-gradient(180deg,#1d1d33,#0b0b12)}
-.hero h1{font-size:34px;margin:0 0 12px}
-.hero p{color:#ccc;font-size:17px}
-.btn{display:inline-block;background:#f5c518;color:#000;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:18px}
-h2{padding:0 20px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 20px 30px}
-.card{background:#1a1a2b;border-radius:14px;overflow:hidden}
-.poster{height:150px;background:linear-gradient(135deg,#3a2b6b,#8a1c4a);display:flex;align-items:center;justify-content:center;font-size:40px}
-.card div{padding:12px}
+.capa-site{width:100%;display:block}
+.hero{padding:25px 20px;text-align:center}
+.hero p{color:#ddd;font-size:17px;line-height:1.5}
+.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
+h2{padding:10px 20px 0}
+.sub{padding:0 20px;color:#bbb}
+.serie{padding:10px 20px;text-align:center}
+.serie img{width:100%;max-width:400px;border-radius:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 20px 25px}
+.card{background:#1a1a2b;border-radius:14px;padding:18px;text-align:center}
+.card .price{font-size:28px;color:#f5c518;font-weight:bold;margin:8px 0}
 .card p{color:#bbb;font-size:14px}
-.price{color:#f5c518;font-weight:bold}
-footer{text-align:center;padding:25px;color:#888;font-size:14px}
+.best{border:2px solid #f5c518}
+.badge{background:#f5c518;color:#000;font-size:11px;font-weight:bold;padding:4px 10px;border-radius:20px}
+.card a{color:#25d366;font-weight:bold;text-decoration:none}
+.pay{margin:0 20px 25px;background:#16251a;border:1px solid #25d366;border-radius:14px;padding:20px;text-align:center}
+.pay .num{font-size:26px;font-weight:bold;margin:6px 0 2px}
+.pay .name{color:#f5c518;margin:0 0 16px}
+.pay p{color:#bbb;margin:0}
+.steps{padding:0 20px 25px;color:#ddd;line-height:1.7}
+footer{text-align:center;padding:25px;color:#888;font-size:14px;background:#10101c}
 </style>
 </head>
 <body>
-<header><div class="logo">NJITE <span>SÉRIES</span></div></header>
+<img class="capa-site" src="IMG-20261225-WA7039.jpg" alt="Njite Séries">
 <section class="hero">
-<h1>Histórias nossas,<br>feitas para ti.</h1>
-<p>Séries moçambicanas no teu celular. Episódio 1 grátis.</p>
-<a class="btn" href="#series">Ver séries</a>
+<p>Plataforma moçambicana de séries curtas 🇲🇿<br>Histórias nossas, feitas para ti.</p>
+<a class="btn" href="https://wa.me/258876447578?text=Ola!%20Quero%20assistir%20as%20series%20da%20Njite">💬 Falar no WhatsApp</a>
 </section>
-<h2 id="series">As nossas séries</h2>
-<div class="grid">
-<div class="card"><div class="poster">🎬</div><div><b>Brevemente</b><p>A primeira série da Njite está a caminho.</p><p class="price">Ep. 1 grátis</p></div></div>
-<div class="card"><div class="poster">🍿</div><div><b>Brevemente</b><p>Novos episódios todas as semanas.</p><p class="price">Paga com M-Pesa</p></div></div>
+<h2>🎬 Catálogo</h2>
+<div class="serie">
+<a href="#precos"><img src="IMG-20261225-WA6365.jpg" alt="Mãe Solteira"></a>
+<p style="color:#bbb">Toca na capa para ver os preços 👆</p>
 </div>
-<footer>Njite Séries © 2026<br>Feito em Moçambique 🇲🇿</footer>
+<h2 id="precos">Preços - Mãe Solteira</h2>
+<p class="sub">200 episódios, 4 temporadas. Escolhe o pacote, paga num dos números abaixo e manda o comprovativo no WhatsApp.</p>
+<div class="grid">
+<div class="card"><b>1 Episódio</b><div class="price">10 MT</div><p>Para experimentar</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%201%20episodio%20de%20Mae%20Solteira%20-%2010MT">Comprar →</a></div>
+<div class="card"><b>1ª Temporada</b><div class="price">350 MT</div><p>50 episódios</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20a%201a%20temporada%20de%20Mae%20Solteira%20-%20350MT">Comprar →</a></div>
+<div class="card"><b>Outras Temporadas</b><div class="price">400 MT</div><p>Cada temporada, 50 episódios</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20uma%20temporada%20de%20Mae%20Solteira%20-%20400MT">Comprar →</a></div>
+<div class="card best"><span class="badge">MAIS VANTAJOSO</span><br><br><b>Série Completa</b><div class="price">1.099 MT</div><p>200 episódios. Poupa 901 MT!</p><a href="https://wa.me/258876447578?text=Ola!%20Quero%20a%20serie%20completa%20Mae%20Solteira%20-%201099MT">Comprar →</a></div>
+</div>
+<h2>💳 Como pagar</h2>
+<div class="pay">
+<p>e-Mola e WhatsApp</p>
+<div class="num">876 447 578</div>
+<p class="name">Sauda Saide</p>
+<p>M-Pesa</p>
+<div class="num">840 442 893</div>
+<p class="name">Sauda Saide</p>
+<p>Confirma o nome antes de meter o PIN.<br>Depois de pagar, manda o comprovativo no WhatsApp.</p>
+</div>
+<h2>Como funciona</h2>
+<div class="steps">
+1️⃣ Escolhe o pacote<br>
+2️⃣ Pagas com e-Mola ou M-Pesa<br>
+3️⃣ Mandas o comprovativo no WhatsApp 876 447 578<br>
+4️⃣ Desbloqueamos e começas a assistir 🍿
+</div>
+<footer>Njite Séries © 2026<br>Plataforma moçambicana de séries curtas 🇲🇿<br>WhatsApp: 876 447 578</footer>
 </body>
 </html>
